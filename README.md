@@ -1,16 +1,103 @@
-# React + Vite
+# Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive expense tracking application built with React and Tailwind CSS to manage income and expenses, monitor transactions, and track your remaining balance.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard Overview:** View total income, total expenses, remaining balance, and total transactions.
+- **Add Transactions:** Add income and expense entries with title, amount, category, and date.
+- **Transaction History:** View all recorded transactions.
+- **Delete Transactions:** Delete individual transactions.
+- **Clear All:** Remove all transactions at once.
+- **Form Validation:** Prevent empty fields and invalid transaction amounts.
+- **Persistent Storage:** Automatically save transactions using browser localStorage.
+- **Currency Formatting:** Display amounts in Indian Rupees (INR).
+- **Responsive Design:** Adapt the interface to different screen sizes.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Tailwind CSS
+- Vite
+- HTML5
+- Browser localStorage
+- Intl.NumberFormat API
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mayukhbuilds/expense-tracker.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd expense-tracker
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+expense-tracker/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Dashboard.jsx
+│   │   ├── Header.jsx
+│   │   ├── TransactionForm.jsx
+│   │   └── TransactionList.jsx
+│   ├── utils/
+│   │   └── currencyFormatter.js
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Data Persistence
+
+Transaction data is stored in the browser's localStorage, allowing the application to retain transactions after a page refresh on the same browser.
+
+## Author
+
+**Mayukh Rajbanshi**
+
+- GitHub: [@mayukhbuilds](https://github.com/mayukhbuilds)
+- Project Repository: [Expense Tracker](https://github.com/mayukhbuilds/expense-tracker)
+
+---
+
+Built as a practical React project to strengthen frontend development skills.

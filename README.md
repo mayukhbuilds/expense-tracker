@@ -2,6 +2,10 @@
 
 A responsive expense tracking application built with React and Tailwind CSS to manage income and expenses, monitor transactions, and track your remaining balance.
 
+## Live Demo
+
+**[View Live Expense Tracker](https://expense-tracker-alpha-eosin.vercel.app/)**
+
 ## Features
 
 - **Dashboard Overview:** View total income, total expenses, remaining balance, and total transactions.
@@ -97,6 +101,7 @@ Transaction data is stored in the browser's localStorage, allowing the applicati
 
 - GitHub: [@mayukhbuilds](https://github.com/mayukhbuilds)
 - Project Repository: [Expense Tracker](https://github.com/mayukhbuilds/expense-tracker)
+- Live Demo: [Expense Tracker](https://expense-tracker-alpha-eosin.vercel.app/)
 
 ---
 
